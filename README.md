@@ -12,7 +12,7 @@ This is a **frontend-only Product Management System** built as part of an interv
 
 ## 🚀 Live Demo
 
-👉 Deployed Link: **(Add your Vercel link here after deployment)**
+👉 Deployed Link: **(https://product-assignment-tau.vercel.app/)**
 
 ---
 
@@ -65,10 +65,10 @@ This is a **frontend-only Product Management System** built as part of an interv
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone: https://github.com/saquib4292/product-assignment
 
 # Go to project directory
-cd your-repo-name
+cd product-assignment
 
 # Install dependencies
 npm install
